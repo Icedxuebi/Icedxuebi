@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=200&section=header&text=Hi%20there,%20I'm%20Tenyyyy%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Genius%20from%20Thailand%20%F0%9F%87%B9%F0%9F%87%AD&descAlignY=55&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=200&section=header&text=Hi%20there,%20I'm%20Icedxuebi%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Genius%20from%20Thailand%20%F0%9F%87%B9%F0%9F%87%AD&descAlignY=55&descSize=18" />
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0e75b6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Data+Science+%26+ML+Enthusiast;Always+learning+new+things+%F0%9F%9A%80)](https://git.io/typing-svg)
 
@@ -14,6 +14,7 @@
 
 - 💻 All of my projects are available **[→ here](https://github.com/Tenyyyy?tab=repositories)**
 - 📫 Reach me at **xuebi@bubblemewraids.com**
+- 🌐 My website **www.kawtummachai.com**
 - 💬 Discord: **thefeelingsblue**
 - 🌱 Based in **Thailand** — passionate about data, systems & design
 
@@ -23,9 +24,9 @@
 
 <div align="left">
 
-[![Email](https://img.shields.io/badge/Email-ekpiti10%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ekpiti10@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ekpiti%40kawtummachai.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ekpiti@kawtummachai.com)
 [![Discord](https://img.shields.io/badge/Discord-thefeelingsblue-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Tenyyyy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tenyyyy)
+[![GitHub](https://img.shields.io/badge/GitHub-Tenyyyy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Icedxuebi)
 
 </div>
 
